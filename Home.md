@@ -1,4 +1,4 @@
 Que IoT Backend
 ===
-
-Well, what are you doing reading me! Take a look at the other pages, they say something of more value!
+- Take a look [here](http://que.apps.rgaus.net) For Que's homepage.
+- Take a look [here](http://que.apps.rgaus.net/docs) For Que's documentation.
